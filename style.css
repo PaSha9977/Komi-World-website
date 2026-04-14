@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background: #0A0A0F;
+  color: white;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Cursor */
+#cursor {
+  width: 18px;
+  height: 18px;
+  background: orange;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: black;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+#hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-name {
+  font-size: 4rem;
+  color: orange;
+}
+
+/* About */
+#about {
+  padding: 4rem 2rem;
+}
+
+.skill-tag {
+  background: orange;
+  padding: 5px 10px;
+  margin: 5px;
+  display: inline-block;
+}
+
+/* Contact */
+#contact {
+  padding: 4rem 2rem;
+}
+
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.submit-btn {
+  padding: 10px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
